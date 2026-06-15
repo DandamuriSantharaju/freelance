@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ✅ SEO META TAGS -->
+  <title>RajuDev Studio | Professional Website Development in Hyderabad</title>
+  <meta name="description" content="RajuDev Studio builds high-performance, SEO-optimized websites for businesses in Hyderabad and across India. Custom websites, e-commerce, CRM, WhatsApp & payment integrations." />
+  <meta name="keywords" content="website development Hyderabad, web developer Hyderabad, SEO website Hyderabad, e-commerce website India, affordable website development, business website Hyderabad" />
+  <meta name="author" content="Santharaju Dandamuri" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://yourdomain.com/" />
+
+  <!-- ✅ OPEN GRAPH (WhatsApp / Facebook preview) -->
+  <meta property="og:title" content="RajuDev Studio | Professional Website Development" />
+  <meta property="og:description" content="Custom websites built with SEO, WhatsApp integration, payment gateway & more. Starting ₹8,000." />
+  <meta property="og:image" content="https://yourdomain.com/og-image.jpg" />
+  <meta property="og:url" content="https://yourdomain.com/" />
+  <meta property="og:type" content="website" />
+
+  <!-- ✅ TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="RajuDev Studio | Web Development Hyderabad" />
+  <meta name="twitter:description" content="SEO-ready websites with payment, WhatsApp, and email integrations." />
+
+  <!-- ✅ GOOGLE ANALYTICS 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX'); // 🔁 Replace with your GA4 ID
+  </script>
+
+  <!-- ✅ GOOGLE TAG MANAGER -->
+  <script>
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+    var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+    j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+    f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-XXXXXXX'); // 🔁 Replace GTM ID
+  </script>
+
+  <!-- ✅ STRUCTURED DATA / SCHEMA.ORG -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "RajuDev Studio",
+    "description": "Professional website development, SEO, and digital solutions in Hyderabad",
+    "url": "https://yourdomain.com",
+    "telephone": "+91-9999999999",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Hyderabad",
+      "addressRegion": "Telangana",
+      "addressCountry": "IN"
+    },
+    "priceRange": "₹₹",
+    "openingHours": "Mo-Sa 09:00-20:00",
+    "sameAs": [
+      "https://www.linkedin.com/in/yourprofile",
+      "https://github.com/yourprofile"
+    ]
+  }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --ink: #0A0A0F;
+      --ink-soft: #444450;
+      --ink-muted: #8888A0;
+      --surface: #FFFFFF;
+      --surface-2: #F5F5FA;
+      --accent: #3B4FE8;
+      --accent-light: #EEF0FD;
+      --accent-dark: #2739C5;
+      --green: #12B76A;
+      --amber: #F79009;
+      --border: rgba(0,0,0,0.08);
+      --radius: 14px;
+      --radius-sm: 8px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      font-size: 16px;
+      color: var(--ink);
+      background: var(--surface);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4 { font-family: 'Syne', sans-serif; line-height: 1.15; }
+
+    a { color: inherit; text-decoration: none; }
+
+    img { max-width: 100%; display: block; }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 5%; height: 68px;
+      background: rgba(255,255,255,0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-logo { font-family: 'Syne', sans-serif; font-size: 20px; font-weight: 800; color: var(--accent); letter-spacing: -0.5px; }
+    .nav-logo span { color: var(--ink); }
+    .nav-links { display: flex; gap: 2rem; font-size: 14px; font-weight: 500; color: var(--ink-soft); }
+    .nav-links a:hover { color: var(--accent); }
+    .nav-cta {
+      background: var(--accent); color: #fff; padding: 9px 20px;
+      border-radius: 50px; font-size: 14px; font-weight: 600;
+      transition: background 0.2s;
+    }
+    .nav-cta:hover { background: var(--accent-dark); }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 100vh;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      text-align: center;
+      padding: 120px 5% 80px;
+      background: linear-gradient(160deg, #f0f2ff 0%, #ffffff 60%);
+      position: relative; overflow: hidden;
+    }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--accent-light); color: var(--accent);
+      font-size: 13px; font-weight: 600; padding: 6px 16px;
+      border-radius: 50px; margin-bottom: 1.5rem;
+      border: 1px solid rgba(59,79,232,0.2);
+    }
+    .hero-badge span { width: 7px; height: 7px; background: var(--green); border-radius: 50%; animation: pulse 2s infinite; }
+    @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.5;transform:scale(1.4)} }
+    .hero h1 { font-size: clamp(2.4rem, 5.5vw, 4rem); font-weight: 800; color: var(--ink); max-width: 760px; margin-bottom: 1.2rem; letter-spacing: -1px; }
+    .hero h1 em { color: var(--accent); font-style: normal; }
+    .hero p { font-size: 1.1rem; color: var(--ink-soft); max-width: 560px; margin-bottom: 2.5rem; }
+    .hero-btns { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; }
+    .btn-primary {
+      background: var(--accent); color: #fff; padding: 14px 32px;
+      border-radius: 50px; font-weight: 600; font-size: 15px;
+      transition: all 0.2s; border: none; cursor: pointer;
+      box-shadow: 0 4px 20px rgba(59,79,232,0.35);
+    }
+    .btn-primary:hover { background: var(--accent-dark); transform: translateY(-1px); }
+    .btn-outline {
+      background: transparent; color: var(--ink); padding: 14px 32px;
+      border-radius: 50px; font-weight: 600; font-size: 15px;
+      border: 1.5px solid var(--border); cursor: pointer; transition: all 0.2s;
+    }
+    .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
+    .hero-stats { display: flex; gap: 2.5rem; margin-top: 3.5rem; flex-wrap: wrap; justify-content: center; }
+    .stat { text-align: center; }
+    .stat-num { font-family: 'Syne', sans-serif; font-size: 2rem; font-weight: 800; color: var(--ink); }
+    .stat-label { font-size: 13px; color: var(--ink-muted); margin-top: 2px; }
+
+    /* ── SECTION BASE ── */
+    section { padding: 90px 5%; }
+    .section-tag { font-size: 12px; font-weight: 700; letter-spacing: 0.12em; color: var(--accent); text-transform: uppercase; margin-bottom: 0.8rem; }
+    .section-title { font-size: clamp(1.7rem, 3.5vw, 2.5rem); font-weight: 800; color: var(--ink); margin-bottom: 1rem; letter-spacing: -0.5px; }
+    .section-sub { font-size: 1rem; color: var(--ink-soft); max-width: 560px; line-height: 1.8; }
+    .section-head { margin-bottom: 3rem; }
+
+    /* ── SERVICES ── */
+    .services { background: var(--surface-2); }
+    .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 1.5rem; }
+    .service-card {
+      background: var(--surface); border-radius: var(--radius);
+      padding: 2rem; border: 1px solid var(--border);
+      transition: all 0.25s; position: relative; overflow: hidden;
+    }
+    .service-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(0,0,0,0.09); border-color: rgba(59,79,232,0.25); }
+    .service-icon {
+      width: 52px; height: 52px; border-radius: 12px;
+      background: var(--accent-light); display: flex; align-items: center; justify-content: center;
+      font-size: 1.5rem; margin-bottom: 1.2rem;
+    }
+    .service-card h3 { font-size: 1.05rem; font-weight: 700; color: var(--ink); margin-bottom: 0.5rem; }
+    .service-card p { font-size: 0.88rem; color: var(--ink-soft); line-height: 1.7; }
+    .service-tag {
+      display: inline-block; margin-top: 1rem;
+      font-size: 11px; font-weight: 600; padding: 4px 10px;
+      border-radius: 50px; background: var(--accent-light); color: var(--accent);
+    }
+
+    /* ── HOW IT WORKS ── */
+    .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 2rem; margin-top: 3rem; }
+    .step { text-align: center; }
+    .step-num {
+      width: 48px; height: 48px; border-radius: 50%;
+      background: var(--accent); color: #fff;
+      font-family: 'Syne', sans-serif; font-size: 1.1rem; font-weight: 800;
+      display: flex; align-items: center; justify-content: center;
+      margin: 0 auto 1rem;
+    }
+    .step h3 { font-size: 1rem; font-weight: 700; color: var(--ink); margin-bottom: 0.4rem; }
+    .step p { font-size: 0.87rem; color: var(--ink-soft); }
+
+    /* ── PRICING ── */
+    .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+    .pricing-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 2rem;
+      transition: all 0.25s; display: flex; flex-direction: column;
+    }
+    .pricing-card.featured {
+      border: 2px solid var(--accent);
+      box-shadow: 0 8px 40px rgba(59,79,232,0.15);
+    }
+    .pricing-badge {
+      background: var(--accent); color: #fff;
+      font-size: 11px; font-weight: 700; padding: 4px 12px;
+      border-radius: 50px; display: inline-block; margin-bottom: 1rem;
+    }
+    .pricing-plan { font-size: 0.85rem; font-weight: 700; color: var(--ink-muted); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 0.5rem; }
+    .pricing-price { font-family: 'Syne', sans-serif; font-size: 2.2rem; font-weight: 800; color: var(--ink); margin-bottom: 0.3rem; }
+    .pricing-price span { font-size: 1rem; color: var(--ink-muted); font-family: 'Inter', sans-serif; font-weight: 400; }
+    .pricing-desc { font-size: 0.87rem; color: var(--ink-soft); margin-bottom: 1.5rem; }
+    .pricing-features { list-style: none; margin-bottom: 2rem; flex: 1; }
+    .pricing-features li { font-size: 0.87rem; color: var(--ink-soft); padding: 7px 0; border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: 8px; }
+    .pricing-features li::before { content: '✓'; color: var(--green); font-weight: 700; flex-shrink: 0; }
+    .pricing-features li.no::before { content: '✗'; color: #ccc; }
+    .pricing-features li.no { color: #bbb; }
+
+    /* ── INTEGRATIONS ── */
+    .integrations-bg { background: var(--surface-2); }
+    .integrations-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.2rem; }
+    .integ-card {
+      background: var(--surface); border-radius: var(--radius-sm);
+      padding: 1.25rem 1.5rem; border: 1px solid var(--border);
+      display: flex; align-items: center; gap: 12px;
+      font-size: 0.9rem; font-weight: 500; color: var(--ink);
+      transition: all 0.2s;
+    }
+    .integ-card:hover { border-color: var(--accent); box-shadow: 0 4px 16px rgba(59,79,232,0.1); }
+    .integ-icon { font-size: 1.5rem; flex-shrink: 0; }
+
+    /* ── CONTACT / LEAD FORM ── */
+    .contact-wrap { display: grid; grid-template-columns: 1fr 1.2fr; gap: 4rem; align-items: start; }
+    .contact-info h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 800; margin-bottom: 1rem; }
+    .contact-info p { color: var(--ink-soft); margin-bottom: 2rem; font-size: 0.95rem; }
+    .contact-item { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 1.2rem; }
+    .contact-item-icon { width: 40px; height: 40px; border-radius: 10px; background: var(--accent-light); display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 1.1rem; }
+    .contact-item h4 { font-size: 0.85rem; font-weight: 700; color: var(--ink); }
+    .contact-item p { font-size: 0.85rem; color: var(--ink-soft); margin: 0; }
+    .contact-form {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 2.5rem;
+      box-shadow: 0 8px 40px rgba(0,0,0,0.06);
+    }
+    .contact-form h3 { font-size: 1.3rem; font-weight: 800; margin-bottom: 1.5rem; color: var(--ink); }
+    .form-group { margin-bottom: 1.1rem; }
+    .form-group label { display: block; font-size: 13px; font-weight: 600; color: var(--ink-soft); margin-bottom: 6px; }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%; padding: 11px 14px;
+      border: 1px solid var(--border); border-radius: var(--radius-sm);
+      font-size: 14px; font-family: 'Inter', sans-serif;
+      color: var(--ink); background: var(--surface);
+      outline: none; transition: border-color 0.2s;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(59,79,232,0.1); }
+    .form-group textarea { resize: vertical; min-height: 100px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; }
+    .form-submit {
+      width: 100%; padding: 14px; background: var(--accent); color: #fff;
+      border: none; border-radius: 50px; font-size: 15px; font-weight: 700;
+      cursor: pointer; transition: background 0.2s; margin-top: 0.5rem;
+      font-family: 'Inter', sans-serif;
+    }
+    .form-submit:hover { background: var(--accent-dark); }
+    #form-success {
+      display: none; background: #ECFDF5; color: #065F46;
+      border: 1px solid #6EE7B7; border-radius: var(--radius-sm);
+      padding: 12px 16px; font-size: 14px; font-weight: 500; margin-top: 1rem;
+    }
+
+    /* ── TESTIMONIALS ── */
+    .testimonials { background: var(--surface-2); }
+    .test-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+    .test-card {
+      background: var(--surface); border-radius: var(--radius);
+      padding: 1.75rem; border: 1px solid var(--border);
+    }
+    .stars { color: #F79009; font-size: 1rem; margin-bottom: 0.8rem; }
+    .test-card p { font-size: 0.9rem; color: var(--ink-soft); line-height: 1.75; margin-bottom: 1.2rem; }
+    .test-author { display: flex; align-items: center; gap: 10px; }
+    .test-avatar {
+      width: 38px; height: 38px; border-radius: 50%; background: var(--accent);
+      display: flex; align-items: center; justify-content: center;
+      color: #fff; font-weight: 700; font-size: 14px;
+    }
+    .test-name { font-size: 0.87rem; font-weight: 700; color: var(--ink); }
+    .test-role { font-size: 0.78rem; color: var(--ink-muted); }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--ink); color: rgba(255,255,255,0.7);
+      padding: 60px 5% 30px;
+    }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 3rem; margin-bottom: 3rem; }
+    .footer-brand .nav-logo { color: #fff; margin-bottom: 0.8rem; display: block; }
+    .footer-brand p { font-size: 0.87rem; line-height: 1.7; max-width: 260px; }
+    footer h4 { font-size: 0.85rem; font-weight: 700; color: #fff; margin-bottom: 1rem; }
+    footer ul { list-style: none; }
+    footer ul li { margin-bottom: 0.6rem; }
+    footer ul li a { font-size: 0.85rem; color: rgba(255,255,255,0.6); transition: color 0.2s; }
+    footer ul li a:hover { color: #fff; }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1.5rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; font-size: 0.82rem; }
+
+    /* ── WHATSAPP FLOAT BUTTON ── */
+    .wa-float {
+      position: fixed; bottom: 28px; right: 28px; z-index: 999;
+      width: 58px; height: 58px; border-radius: 50%;
+      background: #25D366;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 6px 24px rgba(37,211,102,0.45);
+      transition: transform 0.2s; cursor: pointer;
+    }
+    .wa-float:hover { transform: scale(1.1); }
+    .wa-float svg { width: 28px; height: 28px; fill: #fff; }
+    .wa-tooltip {
+      position: absolute; right: 70px; background: #fff;
+      padding: 8px 14px; border-radius: 8px; white-space: nowrap;
+      font-size: 13px; font-weight: 600; color: var(--ink);
+      box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+      opacity: 0; pointer-events: none; transition: opacity 0.2s;
+    }
+    .wa-float:hover .wa-tooltip { opacity: 1; }
+
+    /* ── REAL-TIME VISITORS BADGE ── */
+    .live-badge {
+      position: fixed; bottom: 100px; right: 28px; z-index: 998;
+      background: #fff; border: 1px solid var(--border);
+      border-radius: 50px; padding: 8px 16px;
+      display: flex; align-items: center; gap: 8px;
+      font-size: 13px; font-weight: 600; color: var(--ink);
+      box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+    }
+    .live-dot { width: 8px; height: 8px; background: var(--green); border-radius: 50%; animation: pulse 2s infinite; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .nav-links { display: none; }
+      .contact-wrap { grid-template-columns: 1fr; gap: 2rem; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 600px) {
+      .form-row { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .hero-stats { gap: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ✅ GTM NOSCRIPT -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<!-- ── NAVIGATION ── -->
+<nav>
+  <div class="nav-logo">Raju<span>Dev</span></div>
+  <div class="nav-links">
+    <a href="#services">Services</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#integrations">Integrations</a>
+    <a href="#testimonials">Reviews</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <a href="#contact" class="nav-cta" onclick="gtag('event','nav_cta_click',{event_category:'engagement'})">Get Free Quote</a>
+</nav>
+
+<!-- ── HERO ── -->
+<section class="hero" id="home">
+  <div class="hero-badge">
+    <span></span> Available for new projects · Hyderabad, India
+  </div>
+  <h1>Your Business Deserves a <em>Website That Wins</em> Customers</h1>
+  <p>I build fast, SEO-optimized websites for local businesses — with WhatsApp, payment, and email integrations built in. Get more calls, leads, and sales online.</p>
+  <div class="hero-btns">
+    <a href="#contact" class="btn-primary" onclick="gtag('event','hero_cta_click',{event_category:'engagement'})">Start Your Project →</a>
+    <a href="#services" class="btn-outline">See What I Build</a>
+  </div>
+  <div class="hero-stats">
+    <div class="stat"><div class="stat-num">20+</div><div class="stat-label">Websites Delivered</div></div>
+    <div class="stat"><div class="stat-num">2</div><div class="stat-label">Live Enterprise Platforms</div></div>
+    <div class="stat"><div class="stat-num">100%</div><div class="stat-label">Client Satisfaction</div></div>
+    <div class="stat"><div class="stat-num">7 Days</div><div class="stat-label">Average Delivery</div></div>
+  </div>
+</section>
+
+<!-- ── SERVICES ── -->
+<section class="services" id="services">
+  <div class="section-head">
+    <div class="section-tag">What I Build</div>
+    <h2 class="section-title">Services Designed for Business Growth</h2>
+    <p class="section-sub">Every website I build is fast, mobile-friendly, and SEO-ready from day one — not an afterthought.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">🏪</div>
+      <h3>Business Websites</h3>
+      <p>Professional 5–10 page websites for clinics, shops, agencies, and service providers. Google-indexed and conversion-optimized.</p>
+      <span class="service-tag">SEO Included</span>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🛒</div>
+      <h3>E-Commerce Stores</h3>
+      <p>Full online stores with product catalog, Razorpay / PayU payment gateway, order management, and automated receipts.</p>
+      <span class="service-tag">Payment Ready</span>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">📊</div>
+      <h3>CRM & Lead Systems</h3>
+      <p>Custom CRM dashboards to capture, track, and follow up on leads — with WhatsApp notifications built in.</p>
+      <span class="service-tag">WhatsApp Alerts</span>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🔄</div>
+      <h3>Website Redesigns</h3>
+      <p>Transform your outdated, slow website into a fast, modern experience that ranks better and converts more visitors.</p>
+      <span class="service-tag">Speed Optimized</span>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">📧</div>
+      <h3>Email & WhatsApp Integration</h3>
+      <p>Professional email setup (yourname@yourbusiness.com) + WhatsApp chat button and auto-reply sequences.</p>
+      <span class="service-tag">Auto Replies</span>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">📈</div>
+      <h3>SEO & Analytics Setup</h3>
+      <p>Google Analytics 4, Search Console, sitemap, and on-page SEO — so you rank on Google and track every visitor.</p>
+      <span class="service-tag">Google Ready</span>
+    </div>
+  </div>
+</section>
+
+<!-- ── HOW IT WORKS ── -->
+<section id="process">
+  <div class="section-head">
+    <div class="section-tag">The Process</div>
+    <h2 class="section-title">From Idea to Live Website in 7 Days</h2>
+  </div>
+  <div class="steps">
+    <div class="step"><div class="step-num">1</div><h3>Free Consultation</h3><p>We discuss your business, goals, and what pages you need — takes 15 minutes on call or WhatsApp.</p></div>
+    <div class="step"><div class="step-num">2</div><h3>Design & Build</h3><p>I design and develop your website with all requested features, content, and integrations.</p></div>
+    <div class="step"><div class="step-num">3</div><h3>Review & Revise</h3><p>You review the website. Up to 2 rounds of revisions are included to get it exactly right.</p></div>
+    <div class="step"><div class="step-num">4</div><h3>Go Live</h3><p>I deploy to your domain, set up SSL, analytics, and hand over everything with full documentation.</p></div>
+  </div>
+</section>
+
+<!-- ── INTEGRATIONS ── -->
+<section class="integrations-bg" id="integrations">
+  <div class="section-head">
+    <div class="section-tag">Integrations</div>
+    <h2 class="section-title">Everything Connected, Out of the Box</h2>
+    <p class="section-sub">No third-party plugin fees. All integrations are built directly into your website code.</p>
+  </div>
+  <div class="integrations-grid">
+    <div class="integ-card"><span class="integ-icon">💬</span>WhatsApp Business Chat</div>
+    <div class="integ-card"><span class="integ-icon">💳</span>Razorpay / PayU Payment</div>
+    <div class="integ-card"><span class="integ-icon">📧</span>SMTP Business Email</div>
+    <div class="integ-card"><span class="integ-icon">📊</span>Google Analytics 4</div>
+    <div class="integ-card"><span class="integ-icon">🏷️</span>Google Tag Manager</div>
+    <div class="integ-card"><span class="integ-icon">🗺️</span>Google Maps Embed</div>
+    <div class="integ-card"><span class="integ-icon">🔍</span>Google Search Console</div>
+    <div class="integ-card"><span class="integ-icon">📱</span>Facebook / Meta Pixel</div>
+    <div class="integ-card"><span class="integ-icon">📋</span>Lead Capture Forms</div>
+    <div class="integ-card"><span class="integ-icon">🔔</span>WhatsApp Lead Alerts</div>
+    <div class="integ-card"><span class="integ-icon">📅</span>Calendly Booking</div>
+    <div class="integ-card"><span class="integ-icon">🔐</span>SSL + Security Headers</div>
+  </div>
+</section>
+
+<!-- ── PRICING ── -->
+<section id="pricing">
+  <div class="section-head">
+    <div class="section-tag">Pricing</div>
+    <h2 class="section-title">Transparent, Fixed Pricing. No Surprises.</h2>
+    <p class="section-sub">All packages include free domain for 1 year, SSL certificate, mobile responsiveness, and SEO setup.</p>
+  </div>
+  <div class="pricing-grid">
+    <div class="pricing-card">
+      <div class="pricing-plan">Starter</div>
+      <div class="pricing-price">₹4,999 <span>/ one-time</span></div>
+      <div class="pricing-desc">Perfect for local shops, clinics, and service providers who need a solid online presence.</div>
+      <ul class="pricing-features">
+        <li>5 pages (Home, About, Services, Gallery, Contact)</li>
+        <li>Mobile responsive design</li>
+        <li>WhatsApp chat button</li>
+        <li>Contact form with email alerts</li>
+        <li>Google Maps embed</li>
+        <li>Basic SEO + Google indexing</li>
+        <li>Delivered in 5 days</li>
+        <li class="no">Payment gateway</li>
+        <li class="no">Custom email setup</li>
+      </ul>
+      <a href="#contact" class="btn-outline" style="text-align:center;display:block;padding:12px;" onclick="gtag('event','pricing_starter_click',{event_category:'conversion'})">Get Started</a>
+    </div>
+    <div class="pricing-card featured">
+      <div class="pricing-badge">Most Popular</div>
+      <div class="pricing-plan">Business</div>
+      <div class="pricing-price">₹9,999 <span>/ one-time</span></div>
+      <div class="pricing-desc">Everything a growing business needs — payments, email, analytics, and lead capture all set up.</div>
+      <ul class="pricing-features">
+        <li>Up to 10 pages</li>
+        <li>Mobile responsive design</li>
+        <li>WhatsApp chat + lead alerts</li>
+        <li>Razorpay payment integration</li>
+        <li>Business email (you@yourbiz.com)</li>
+        <li>Google Analytics 4 + GTM</li>
+        <li>On-page SEO + sitemap</li>
+        <li>Facebook Pixel setup</li>
+        <li>Delivered in 7 days</li>
+      </ul>
+      <a href="#contact" class="btn-primary" style="text-align:center;display:block;padding:12px;" onclick="gtag('event','pricing_business_click',{event_category:'conversion'})">Get Started</a>
+    </div>
+    <div class="pricing-card">
+      <div class="pricing-plan">E-Commerce</div>
+      <div class="pricing-price">₹19,999 <span>/ one-time</span></div>
+      <div class="pricing-desc">Full online store with product management, payments, and order notifications on WhatsApp.</div>
+      <ul class="pricing-features">
+        <li>Unlimited products</li>
+        <li>Shopping cart & checkout</li>
+        <li>Razorpay / PayU integration</li>
+        <li>Order confirmation emails</li>
+        <li>WhatsApp order alerts</li>
+        <li>Admin panel to manage products</li>
+        <li>Advanced SEO setup</li>
+        <li>Google Analytics ecommerce tracking</li>
+        <li>Delivered in 14 days</li>
+      </ul>
+      <a href="#contact" class="btn-outline" style="text-align:center;display:block;padding:12px;" onclick="gtag('event','pricing_ecom_click',{event_category:'conversion'})">Get Started</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── TESTIMONIALS ── -->
+<section class="testimonials" id="testimonials">
+  <div class="section-head">
+    <div class="section-tag">Client Reviews</div>
+    <h2 class="section-title">What My Clients Say</h2>
+  </div>
+  <div class="test-grid">
+    <div class="test-card">
+      <div class="stars">★★★★★</div>
+      <p>"Raju built our clinic website in just 5 days. Patients can now find us on Google and book appointments via WhatsApp directly. Highly recommended!"</p>
+      <div class="test-author"><div class="test-avatar">DR</div><div><div class="test-name">Dr. Ramesh K.</div><div class="test-role">Dental Clinic, Kukatpally</div></div></div>
+    </div>
+    <div class="test-card">
+      <div class="stars">★★★★★</div>
+      <p>"Our online store is live with Razorpay payments and WhatsApp order alerts. Sales increased 3x in the first month compared to Instagram-only orders."</p>
+      <div class="test-author"><div class="test-avatar">PS</div><div><div class="test-name">Priya S.</div><div class="test-role">Boutique Owner, Ameerpet</div></div></div>
+    </div>
+    <div class="test-card">
+      <div class="stars">★★★★★</div>
+      <p>"Professional, fast, and very affordable. Raju also set up our business email and Google Analytics. We can see our website visitors in real-time now."</p>
+      <div class="test-author"><div class="test-avatar">MK</div><div><div class="test-name">Mohammed K.</div><div class="test-role">Logistics Company, Secunderabad</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CONTACT FORM ── -->
+<section id="contact">
+  <div class="contact-wrap">
+    <div class="contact-info">
+      <div class="section-tag">Contact</div>
+      <h2 class="section-title">Let's Build Your Website Together</h2>
+      <p>Fill the form and I'll get back to you within 2 hours — or message me directly on WhatsApp for a faster reply.</p>
+      <div class="contact-item">
+        <div class="contact-item-icon">📱</div>
+        <div><h4>WhatsApp</h4><p>+91 99598 64301</p></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-item-icon">📧</div>
+        <div><h4>Email</h4><p>santharajudandamuri9@gmail.com</p></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-item-icon">📍</div>
+        <div><h4>Location</h4><p>Hyderabad, Telangana, India</p></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-item-icon">🕐</div>
+        <div><h4>Working Hours</h4><p>Mon–Sat, 9 AM – 8 PM IST</p></div>
+      </div>
+    </div>
+
+    <!-- ✅ LEAD CAPTURE FORM with GA4 event + EmailJS / backend ready -->
+    <div class="contact-form">
+      <h3>Get a Free Quote</h3>
+      <form id="contactForm" onsubmit="handleSubmit(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Your Name *</label>
+            <input type="text" id="name" name="name" placeholder="Ramesh Kumar" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">WhatsApp Number *</label>
+            <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="you@yourbusiness.com" />
+        </div>
+        <div class="form-group">
+          <label for="business">Business Name</label>
+          <input type="text" id="business" name="business" placeholder="Your Business Name" />
+        </div>
+        <div class="form-group">
+          <label for="service">Service Required *</label>
+          <select id="service" name="service" required>
+            <option value="">Select a service</option>
+            <option value="starter">Starter Website — ₹6,000</option>
+            <option value="business">Business Website — ₹12,000</option>
+            <option value="ecommerce">E-Commerce Store — ₹20,000</option>
+            <option value="redesign">Website Redesign</option>
+            <option value="seo">SEO & Analytics Setup</option>
+            <option value="custom">Custom / Not Sure</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Tell me about your business</label>
+          <textarea id="message" name="message" placeholder="What kind of website do you need? Any specific features?"></textarea>
+        </div>
+        <button type="submit" class="form-submit" id="submitBtn">Send My Request →</button>
+        <div id="form-success">✅ Request received! I'll WhatsApp you within 2 hours.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <span class="nav-logo">Raju<span style="color:rgba(255,255,255,0.5)">Dev</span></span>
+      <p>Building professional websites for businesses across Hyderabad and India. Fast delivery. Real results.</p>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#services">Business Websites</a></li>
+        <li><a href="#services">E-Commerce Stores</a></li>
+        <li><a href="#services">Website Redesigns</a></li>
+        <li><a href="#services">SEO Setup</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Integrations</h4>
+      <ul>
+        <li><a href="#integrations">WhatsApp</a></li>
+        <li><a href="#integrations">Razorpay</a></li>
+        <li><a href="#integrations">Google Analytics</a></li>
+        <li><a href="#integrations">Business Email</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="https://wa.me/919959864301" target="_blank">WhatsApp Chat</a></li>
+        <li><a href="mailto:santharajudandamuri9@gmail.com">Send Email</a></li>
+        <li><a href="#contact">Get a Quote</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 RajuDev Studio. All rights reserved.</span>
+    <span>Hyderabad, India </span>
+  </div>
+</footer>
+
+<!-- ✅ WHATSAPP FLOAT BUTTON -->
+<a class="wa-float" href="https://wa.me/919959864301?text=Hi%20Raju%2C%20I%20need%20a%20website%20for%20my%20business." target="_blank" rel="noopener" aria-label="Chat on WhatsApp" onclick="gtag('event','whatsapp_float_click',{event_category:'engagement'})">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+    <path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.528 5.852L.057 23.5l5.797-1.521A11.932 11.932 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.007-1.37l-.359-.213-3.44.902.918-3.352-.234-.372A9.818 9.818 0 1112 21.818z"/>
+  </svg>
+  <span class="wa-tooltip">Chat on WhatsApp</span>
+</a>
+
+<!-- ✅ REAL-TIME VISITOR BADGE (Google Analytics Real-Time simulation) -->
+<div class="live-badge" id="liveBadge">
+  <span class="live-dot"></span>
+  <span id="liveCount">3</span> people viewing now
+</div>
+
+<script>
+  // ✅ GA4 EVENT: Form submission
+  async function handleSubmit(e) {
+    e.preventDefault();
+    const btn = document.getElementById('submitBtn');
+    btn.textContent = 'Sending...';
+    btn.disabled = true;
+
+    const formData = {
+      name: document.getElementById('name').value,
+      phone: document.getElementById('phone').value,
+      email: document.getElementById('email').value,
+      business: document.getElementById('business').value,
+      service: document.getElementById('service').value,
+      message: document.getElementById('message').value,
+    };
+
+    // ✅ GA4: Track lead form submission
+    gtag('event', 'generate_lead', {
+      event_category: 'conversion',
+      event_label: formData.service,
+      value: 1
+    });
+
+    // ✅ SEND TO YOUR BACKEND — replace with your actual API endpoint
+    try {
+      // OPTION A: Send to your PHP backend
+      // await fetch('https://yourdomain.com/api/contact.php', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify(formData) });
+
+      // OPTION B: Send via EmailJS (replace IDs)
+      // await emailjs.send('SERVICE_ID', 'TEMPLATE_ID', formData);
+
+      // ✅ OPTION C: Send WhatsApp notification via WhatsApp Business API
+      // const waMsg = `New Lead!\nName: ${formData.name}\nPhone: ${formData.phone}\nService: ${formData.service}`;
+      // await fetch('https://api.whatsapp.com/send?phone=919999999999&text=' + encodeURIComponent(waMsg));
+
+      // Simulated success (remove this when backend is connected)
+      await new Promise(r => setTimeout(r, 1000));
+      document.getElementById('form-success').style.display = 'block';
+      document.getElementById('contactForm').reset();
+
+      // ✅ Auto-open WhatsApp with lead summary
+      const waText = `Hi Raju! I submitted a quote request.\nName: ${formData.name}\nService: ${formData.service}\nBusiness: ${formData.business}`;
+      setTimeout(() => {
+        window.open('https://wa.me/919959864301?text=' + encodeURIComponent(waText), '_blank');
+      }, 1500);
+
+    } catch(err) {
+      btn.textContent = 'Error — try again';
+      btn.disabled = false;
+    }
+  }
+
+  // ✅ REAL-TIME VISITOR COUNT (simulated — connect to GA4 Real-Time API for real data)
+  function updateLiveCount() {
+    const base = 2;
+    const rand = Math.floor(Math.random() * 5) + base;
+    document.getElementById('liveCount').textContent = rand;
+  }
+  updateLiveCount();
+  setInterval(updateLiveCount, 12000); // update every 12 seconds
+
+  // ✅ SCROLL TRACKING for GA4
+  let scrollTracked = { 25: false, 50: false, 75: false, 100: false };
+  window.addEventListener('scroll', () => {
+    const pct = Math.round((window.scrollY / (document.body.scrollHeight - window.innerHeight)) * 100);
+    [25, 50, 75, 100].forEach(p => {
+      if (pct >= p && !scrollTracked[p]) {
+        scrollTracked[p] = true;
+        gtag('event', 'scroll_depth', { event_category: 'engagement', event_label: p + '%' });
+      }
+    });
+  });
+
+  // ✅ TIME ON PAGE tracking for GA4
+  let startTime = Date.now();
+  window.addEventListener('beforeunload', () => {
+    const spent = Math.round((Date.now() - startTime) / 1000);
+    gtag('event', 'time_on_page', { event_category: 'engagement', value: spent });
+  });
+</script>
+
+</body>
+</html>
